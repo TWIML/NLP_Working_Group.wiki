@@ -1,6 +1,6 @@
 Welcome to the NLP Working Group!!!
 
-Idea of this group is to explore industry user cases on NLP & work on projects. Initially following three stream has been setup.
+Idea of this group is to explore industry use cases on NLP & work on projects. Initially following three streams have been setup.
 
        1. NLP Fundamentals 
        2. NLP Embeddings
