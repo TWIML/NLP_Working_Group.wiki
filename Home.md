@@ -28,3 +28,5 @@ Also checkout [here](https://github.com/TWIML/NLP_Working_Group/tree/master/nlp_
    This group aim to work on Summarization of long PDF documents
 
 
+
+All are welcome to join any/all substreams. We would encourage everyone to bring any idea/dataset or use case/issue they are working on to the meeting. 
