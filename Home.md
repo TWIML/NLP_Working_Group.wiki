@@ -1,9 +1,11 @@
 Welcome to the NLP Working Group!!!
 
-Please join Slack Channel [#nlp_projects](https://twimlai.slack.com/archives/C012Y999ULS) to get latest updates.
-This group meet every Saturday 9:30 am PST. Join call over [Zoom](https://us02web.zoom.us/j/87248597742)
+Idea of this group is to explore industry use cases on NLP & work on projects.
 
-Idea of this group is to explore industry use cases on NLP & work on projects. Initially following three streams have been setup.
+Join Slack Channel [#nlp_projects](https://twimlai.slack.com/archives/C012Y999ULS) to get latest updates.
+This group meet every Saturday 9:30 am PST. If interested Join [Zoom](https://us02web.zoom.us/j/87248597742) call.
+
+ Main group has follwing sub-streams 
 
        1. NLP Fundamentals 
        2. NLP Embeddings
@@ -16,7 +18,7 @@ Idea of this group is to explore industry use cases on NLP & work on projects. I
 Also checkout [here](https://github.com/TWIML/NLP_Working_Group/tree/master/nlp_fundamentals) for more resources. 
 
 ### NLP Embeddings
-   Here you would explore more advanced techniques like Tranformers, BERT , ELMO, GLUe etc. If interested join TWIML slack channel #nlp_enbeddings.
+   Here you would explore more advanced techniques like Tranformers , BERT , ELMO, GLUe etc. If interested join TWIML slack channel #nlp_enbeddings.
 
    Also checkout [here](https://github.com/TWIML/NLP_Working_Group/tree/master/nlp_embeddings) for more resources.
 
