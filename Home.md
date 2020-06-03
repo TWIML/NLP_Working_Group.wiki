@@ -1,5 +1,8 @@
 Welcome to the NLP Working Group!!!
 
+Please join Slack Channel [#nlp_projects](https://twimlai.slack.com/archives/C012Y999ULS) to get latest updates.
+This group meet every Saturday 9:30 am PST. Join call over [Zoom](https://us02web.zoom.us/j/87248597742)
+
 Idea of this group is to explore industry use cases on NLP & work on projects. Initially following three streams have been setup.
 
        1. NLP Fundamentals 
@@ -17,7 +20,7 @@ Also checkout [here](https://github.com/TWIML/NLP_Working_Group/tree/master/nlp_
 
    Also checkout [here](https://github.com/TWIML/NLP_Working_Group/tree/master/nlp_embeddings) for more resources.
 
-   This group meet every Friday 9AM PST (8am PST on 5th June, once off meeting change)  to discuss findings & set tone for next week. Join Zoom meeting https://us02web.zoom.us/j/86086184061
+   This group meet every Friday 9AM PST (8am PST on 5th June, once off meeting change)  to discuss findings & set tone for next week. Tune into [Zoom](https://us02web.zoom.us/j/86086184061) meeting 
 
 ### NLP Summarization
    This group aim to work on Summarization of long PDF documents
