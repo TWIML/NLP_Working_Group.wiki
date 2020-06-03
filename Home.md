@@ -15,4 +15,11 @@ Also checkout [here](https://github.com/TWIML/NLP_Working_Group/tree/master/nlp_
 ### NLP Embeddings
    Here you would explore more advanced techniques like Tranformers, BERT , ELMO, GLUe etc. If interested join TWIML slack channel #nlp_enbeddings.
 
-   Also checkout [here]
+   Also checkout [here](https://github.com/TWIML/NLP_Working_Group/tree/master/nlp_embeddings) for more resources.
+
+   This group meet every Friday 9AM PST (8am PST on 5th June, once off meeting change)  to discuss findings & set tone for next week. Join Zoom meeting https://us02web.zoom.us/j/86086184061
+
+### NLP Summarization
+   This group aim to work on Summarization of long PDF documents
+
+
