@@ -8,5 +8,11 @@ Idea of this group is to explore industry use cases on NLP & work on projects. I
 
    
 ### NLP Fundamentals 
-   Here you would explore fundamentals building blocks of NLP like Word2Vec , Glove , RNN etc. If interested join TWIML slack channel #nlp_fundamentals.Also checkout [here](https://github.com/TWIML/NLP_Working_Group/tree/master/nlp_fundamentals) for more reseorces. 
+   Here you would explore fundamentals building blocks of NLP like Word2Vec , Glove , RNN , LSTM etc. If interested join TWIML slack channel #nlp_fundamentals.
 
+Also checkout [here](https://github.com/TWIML/NLP_Working_Group/tree/master/nlp_fundamentals) for more resources. 
+
+### NLP Embeddings
+   Here you would explore more advanced techniques like Tranformers, BERT , ELMO, GLUe etc. If interested join TWIML slack channel #nlp_enbeddings.
+
+   Also checkout [here]
