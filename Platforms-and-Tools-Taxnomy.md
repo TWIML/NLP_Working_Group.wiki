@@ -6,6 +6,12 @@ Here are list of NLP libraires not listed in the above blog article:
 
 AllenNLP, Intel NLP Architect, SciKit-Learn
 
+Java script: NLP.js
+Java: Apache OpenNLP
+
+AWS Deep Learning AMIs,IBM Watson, Google Cloud Natural Language, Azure Cognitive Services, 
+
+
 Here is a list of nlp market players 
 7.ai, Inc., 3M, Abe AI Inc., Amazon Web Services, Inc., Apple Inc., Aylien Ltd., Cortical.io, DigitalGenius, Dolbey, Expert System S.p.A., Explosion AI (spaCy), Flamingo.ai, Google , Hewlett Packard Enterprise Development LP, HK SMARTMV LIMITED, IBM , Lexalytics, Microsoft ,MonkeyLearn Inc., NetBase Solutions, Inc., SAS Institute, Inc., SoundHound Inc., TextRazor Ltd., and Verint
 
