@@ -10,7 +10,7 @@ Java script: NLP.js. Retext,Compromise,Natural
 
 Java: Apache OpenNLP,StanfordNLP,CogCompNLP
 
-AWS Deep Learning AMIs,IBM Watson, Google Cloud Natural Language, Azure Cognitive Services, Oracle Digital Assistant
+AWS Deep Learning AMIs,IBM Watson, Google Cloud Natural Language, Azure Cognitive Services, Oracle OCI data science/Digital Assistant
 
 
 Here is a list of nlp market players 
