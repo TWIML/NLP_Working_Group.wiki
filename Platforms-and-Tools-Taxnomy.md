@@ -4,10 +4,11 @@ This week will review [list of NLP libraries](https://kleiber.me/blog/2018/02/25
 
 Here are list of NLP libraires not listed in the above blog article: 
 
-AllenNLP, Intel NLP Architect, SciKit-Learn
+AllenNLP, Intel NLP Architect,PyTorch-NLP, SciKit-Learn,Textacy
 
-Java script: NLP.js;
-Java: Apache OpenNLP
+Java script: NLP.js. Retext,Compromise,Natural
+
+Java: Apache OpenNLP,StanfordNLP,CogCompNLP
 
 AWS Deep Learning AMIs,IBM Watson, Google Cloud Natural Language, Azure Cognitive Services, 
 
