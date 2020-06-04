@@ -8,7 +8,6 @@ Intel NLP Architect
 SciKit-Learn
 
 Here is a list of nlp market players 
-[natural-language-processing-nlp-market-size-trends-and-forecast-2019-2026](https://www.bccourier.com/natural-language-processing-nlp-market-size-trends-and-forecast-2019-2026/)
 7.ai, Inc., 3M, Abe AI Inc., Amazon Web Services, Inc., Apple Inc., Aylien Ltd., Cortical.io, DigitalGenius, Dolbey, Expert System S.p.A., Explosion AI (spaCy), Flamingo.ai, Google , Hewlett Packard Enterprise Development LP, HK SMARTMV LIMITED, IBM , Lexalytics, Microsoft ,MonkeyLearn Inc., NetBase Solutions, Inc., SAS Institute, Inc., SoundHound Inc., TextRazor Ltd., and Verint
 
 
