@@ -10,10 +10,8 @@ Here is a list of nlp market players
 7.ai, Inc., 3M, Abe AI Inc., Amazon Web Services, Inc., Apple Inc., Aylien Ltd., Cortical.io, DigitalGenius, Dolbey, Expert System S.p.A., Explosion AI (spaCy), Flamingo.ai, Google , Hewlett Packard Enterprise Development LP, HK SMARTMV LIMITED, IBM , Lexalytics, Microsoft ,MonkeyLearn Inc., NetBase Solutions, Inc., SAS Institute, Inc., SoundHound Inc., TextRazor Ltd., and Verint
 
 
-Another topic will be discussed this week is list of data lake players: 
+Another topic will be discussed this week is list of data lake players and vendor lock-in: 
 snowflake,  [Upsolver](https://idk.dev/how-ironsource-built-a-multi-purpose-data-lake-with-upsolver-amazon-s3-and-amazon-athena/)
-
-Vendor Lock-in ? 
 what do you have planned for your roadmap.....portability. So today we're really AWS focused, but we don't want to be exclusively for AWS customers, we want like kind of anyone who has a data lake or wants a data lake to be able to do it if they're on prem, if they're in Asia, or wherever it is. So I think that's a big thing is is just making sure that that that really everyone can have access. 
 
 
