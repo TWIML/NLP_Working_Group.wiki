@@ -4,7 +4,7 @@ This week will review [list of NLP libraries](https://kleiber.me/blog/2018/02/25
 
 Here are list of NLP libraires not listed in the above blog article: 
 
-AllenNLP, Intel NLP Architect,PyTorch-NLP, SciKit-Learn,Textacy
+AllenNLP, Intel NLP Architect,PyTorch-NLP, SciKit-Learn,Textacy and numerous more non-English NLP libraries
 
 Java script: NLP.js. Retext,Compromise,Natural
 
