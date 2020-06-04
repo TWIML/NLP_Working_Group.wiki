@@ -6,7 +6,7 @@ Here are list of NLP libraires not listed in the above blog article:
 
 AllenNLP, Intel NLP Architect, SciKit-Learn
 
-Java script: NLP.js
+Java script: NLP.js;
 Java: Apache OpenNLP
 
 AWS Deep Learning AMIs,IBM Watson, Google Cloud Natural Language, Azure Cognitive Services, 
