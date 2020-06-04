@@ -11,6 +11,5 @@ Here is a list of nlp market players
 
 
 Another topic will be discussed this week is list of data lake players: 
-snowflake,  [Upsolver](https://idk.dev/how-ironsource-built-a-multi-purpose-data-lake-with-upsolver-amazon-s3-and-amazon-athena/)
+snowflake,  [Upsolver - a solution that could be available on-premise](https://idk.dev/how-ironsource-built-a-multi-purpose-data-lake-with-upsolver-amazon-s3-and-amazon-athena/)
 
-[Upsolver and Bigquery ](https://www.youtube.com/watch?v=VMg18Y9eKDI)
