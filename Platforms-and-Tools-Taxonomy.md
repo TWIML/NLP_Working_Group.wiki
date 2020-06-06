@@ -11,6 +11,8 @@ There are already many [speech recognition software](https://en.wikipedia.org/wi
 
 ### 3. natural language generation.
 
+
+
 ## List of NLP libraries
 Here is a [list of NLP libraries](https://kleiber.me/blog/2018/02/25/top-10-python-nlp-libraries-2018/)
 
