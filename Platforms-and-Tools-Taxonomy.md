@@ -5,9 +5,17 @@ Where the opportunities will be for NLP practionners
 According to [Wipedia - NLP](https://en.wikipedia.org/wiki/Natural_language_processing#Speech), Challenges in natural language processing frequently involve speech recognition, natural language understanding, and natural language generation. 
 
 ### 1. speech recognition
+
+[Speech Recognition != Natural Language Understanding](https://blogs.aspect.com/dont-confuse-speech-recognition-with-natural-language-understanding/)
+...speech recognition (really: transcription); knowing the words that were uttered, but not knowing yet what they mean, semantically and pragmatically, i.e. what we want the computer to do with the command/utterance/response heard.
+Understanding and interpreting what one heard
+
+So, we’re missing a huge step to enable a computer to engage in meaningful dialog with us: the act of understanding what the user is saying. Once we’re in the text domain, we then need the computer to understand. That phase is referred to as natural language understanding. The output of this step is what’s called a semantic representation, or semantic interpretation. 
+
 There are already many [speech recognition software](https://en.wikipedia.org/wiki/List_of_speech_recognition_software). 
 
 systems like GPT-2 could be used to create [Better speech recognition systems](https://openai.com/blog/better-language-models/)
+
 
 ### 2. natural language understanding
 
