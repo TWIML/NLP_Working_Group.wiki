@@ -9,8 +9,12 @@ There are already many [speech recognition software](https://en.wikipedia.org/wi
 
 ### 2. natural language understanding
 
+
+
 ### 3. natural language generation.
 
+According to [Blog about NLG](https://narrativescience.com/resource/blog/what-is-natural-language-generation/)
+Gartner’s recent Hype Cycle for BI and Analytics sums up the difference between NLG and NLP (Natural Language Processing) well:  “Whereas NLP is focused on deriving analytic insights from textual data, NLG is used to synthesize textual content by combining analytic output with contextualized narratives.”
 
 
 ## List of NLP libraries
