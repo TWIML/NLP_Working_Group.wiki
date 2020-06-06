@@ -11,7 +11,7 @@ This group meet every Saturday 9:30 am PST. If interested Join [Zoom](https://us
        2. NLP Embeddings
        3. Summarization (Long Documents)
 
-In the mean time, we will work on [Platforms-and-Tools-Taxnomy](https://github.com/TWIML/NLP_Working_Group/wiki/Platforms-and-Tools-Taxnomy)
+In the mean time, we will work on [Platforms-and-Tools-Taxonomy](https://github.com/TWIML/NLP_Working_Group/wiki/Platforms-and-Tools-Taxonomy)
    
 ### NLP Fundamentals 
    Here you would explore fundamentals building blocks of NLP like Word2Vec , Glove , RNN , LSTM etc. If interested join TWIML slack channel #nlp_fundamentals.
