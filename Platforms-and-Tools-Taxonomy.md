@@ -7,9 +7,12 @@ According to [Wipedia - NLP](https://en.wikipedia.org/wiki/Natural_language_proc
 ### 1. speech recognition
 There are already many [speech recognition software](https://en.wikipedia.org/wiki/List_of_speech_recognition_software). 
 
+systems like GPT-2 could be used to create [Better speech recognition systems](https://openai.com/blog/better-language-models/)
+
 ### 2. natural language understanding
 
-
+This [Medium Article](https://medium.com/@lola.com/nlp-vs-nlu-whats-the-difference-d91c06780992) gives
+"A good rule of thumb is to use the term NLU if you’re just talking about a machine’s ability to understand what we say"
 
 ### 3. natural language generation.
 
