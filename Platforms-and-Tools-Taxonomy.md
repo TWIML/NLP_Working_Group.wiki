@@ -1,14 +1,15 @@
 # NLP 
 
-## The Problem to solve ( Synonym to where the opportunities will be for NLP practionners) 
+## The Problem to solve 
+Where the opportunities will be for NLP practionners 
 According to [Wipedia - NLP](https://en.wikipedia.org/wiki/Natural_language_processing#Speech), Challenges in natural language processing frequently involve speech recognition, natural language understanding, and natural language generation. 
 
-### speech recognition
+### 1. speech recognition
 There are already many [speech recognition software](https://en.wikipedia.org/wiki/List_of_speech_recognition_software). 
 
-### natural language understanding
+### 2. natural language understanding
 
-### natural language generation.
+### 3. natural language generation.
 
 ## List of NLP libraries
 Here is a [list of NLP libraries](https://kleiber.me/blog/2018/02/25/top-10-python-nlp-libraries-2018/)
@@ -25,6 +26,9 @@ Platform: AWS Deep Learning AMIs,IBM Watson, Google Cloud Natural Language, Azur
 
 Here is a list of nlp market players from another research: 
 7.ai, Inc., 3M, Abe AI Inc., Amazon Web Services, Inc., Apple Inc., Aylien Ltd., Cortical.io, DigitalGenius, Dolbey, Expert System S.p.A., Explosion AI (spaCy), Flamingo.ai, Google , Hewlett Packard Enterprise Development LP, HK SMARTMV LIMITED, IBM , Lexalytics, Microsoft ,MonkeyLearn Inc., NetBase Solutions, Inc., SAS Institute, Inc., SoundHound Inc., TextRazor Ltd., and Verint
+
+
+
 
 
 # Data Lake
