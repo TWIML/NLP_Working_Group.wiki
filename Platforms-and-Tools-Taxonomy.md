@@ -1,19 +1,25 @@
-## This is to compare machine learning platforms and Tools: 
+# NLP 
 
+## The Problem to solve ( Synonym to where the opportunities will be for NLP practionners) 
 According to [Wipedia - NLP](https://en.wikipedia.org/wiki/Natural_language_processing#Speech), Challenges in natural language processing frequently involve speech recognition, natural language understanding, and natural language generation. 
 
+### speech recognition
 There are already many [speech recognition software](https://en.wikipedia.org/wiki/List_of_speech_recognition_software). 
 
+### natural language understanding
 
+### natural language generation.
+
+## List of NLP libraries
 Here is a [list of NLP libraries](https://kleiber.me/blog/2018/02/25/top-10-python-nlp-libraries-2018/)
 
 Following are NLP libraires not listed in the above blog article: 
 
 AllenNLP, Intel NLP Architect,PyTorch-NLP, SciKit-Learn,SPark NLP, Textacy and numerous more non-English NLP libraries
 
-Java script: NLP.js. Retext,Compromise,Natural
+Java script based Libraries: NLP.js. Retext,Compromise,Natural
 
-Java: Apache OpenNLP,StanfordNLP,CogCompNLP
+Java based Libraries : Apache OpenNLP,StanfordNLP,CogCompNLP
 
 Platform: AWS Deep Learning AMIs,IBM Watson, Google Cloud Natural Language, Azure Cognitive Services, Oracle OCI data science/Digital Assistant
 
@@ -21,8 +27,11 @@ Here is a list of nlp market players from another research:
 7.ai, Inc., 3M, Abe AI Inc., Amazon Web Services, Inc., Apple Inc., Aylien Ltd., Cortical.io, DigitalGenius, Dolbey, Expert System S.p.A., Explosion AI (spaCy), Flamingo.ai, Google , Hewlett Packard Enterprise Development LP, HK SMARTMV LIMITED, IBM , Lexalytics, Microsoft ,MonkeyLearn Inc., NetBase Solutions, Inc., SAS Institute, Inc., SoundHound Inc., TextRazor Ltd., and Verint
 
 
-## Another topic can be discussed this week data lake players and vendor lock-in: 
+# Data Lake
+
+## How to put the NLP applications into production ? 
 snowflake,  [Upsolver](https://idk.dev/how-ironsource-built-a-multi-purpose-data-lake-with-upsolver-amazon-s3-and-amazon-athena/)
+NLP data (Video, Audio, Text) needs to be store some where.    
 
 In a recent [podcast about upsolver](https://www.dataengineeringpodcast.com/upsolver-data-lake-database-administrator-episode-135/)  what do you have planned for your roadmap.....portability. So today we're really AWS focused, but we don't want to be exclusively for AWS customers, we want like kind of anyone who has a data lake or wants a data lake to be able to do it if they're on prem, if they're in Asia, or wherever it is. So I think that's a big thing is is just making sure that that that really everyone can have access. 
 
