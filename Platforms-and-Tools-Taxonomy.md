@@ -57,4 +57,7 @@ NLP data (Video, Audio, Text) needs to be store some where.
 
 In a recent [podcast about upsolver](https://www.dataengineeringpodcast.com/upsolver-data-lake-database-administrator-episode-135/)  what do you have planned for your roadmap.....portability. So today we're really AWS focused, but we don't want to be exclusively for AWS customers, we want like kind of anyone who has a data lake or wants a data lake to be able to do it if they're on prem, if they're in Asia, or wherever it is. So I think that's a big thing is is just making sure that that that really everyone can have access. 
 
+# FLOW.....
+
+## mlflow vs. kubeflow 
 
