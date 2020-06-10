@@ -65,3 +65,6 @@ In a recent [podcast about upsolver](https://www.dataengineeringpodcast.com/upso
 
 MLflow is a python package that covers some key steps in model management. Kubeflow is a combination of open-source libraries that depends on a Kubernetes cluster to provide a computing environment for ML model development and production tools
 
+# Streaming
+
+##  Pulsar vs Kafka
