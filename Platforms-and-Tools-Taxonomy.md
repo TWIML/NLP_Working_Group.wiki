@@ -68,3 +68,12 @@ MLflow is a python package that covers some key steps in model management. Kubef
 # Streaming
 
 ##  Pulsar vs Kafka
+
+According to [this blog](https://dzone.com/articles/life-beyond-kafka-with-apache-pulsar)
+
+"..due to the design of Kafka, all of my projects using Kafka have been suffering similar problems:
+
+    High latency.
+    Poor scalability.
+    Difficulty supporting a global architecture.
+    High OpEx."
