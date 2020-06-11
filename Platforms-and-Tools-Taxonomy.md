@@ -1,4 +1,4 @@
-The business use case, The programming language (python, Java, Julia...), The AI capabilities 
+The business use case, The programming language (python, Java, Julia...), other AI capabilities 
 
 # NLP 
 
