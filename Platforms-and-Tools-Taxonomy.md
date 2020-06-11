@@ -1,3 +1,5 @@
+The business use case, The programming language, The AI capabilities 
+
 # NLP 
 
 ## The Problem to solve 
