@@ -6,3 +6,6 @@ Transformer Paper : [**Attention Is All You Need**](https://arxiv.org/abs/1706.0
 
 
 ktrain: [A Lightweight Wrapper for Keras to Help Train Neural Networks](https://github.com/amaiya/ktrain#overview)
+
+
+Fast-AI implementation of [Transformers](http://dev.fast.ai/tutorial.transformers) 
