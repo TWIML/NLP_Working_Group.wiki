@@ -36,6 +36,22 @@ Gartner’s recent Hype Cycle for BI and Analytics sums up the difference betwee
 
 
 
+
+
+## List of NLP libraries
+Here is a [list of NLP libraries](https://kleiber.me/blog/2018/02/25/top-10-python-nlp-libraries-2018/)
+
+Following are NLP libraires not listed in the above blog article: 
+
+AllenNLP, Intel NLP Architect,PyTorch-NLP, SciKit-Learn,SPark NLP, Textacy and numerous more non-English NLP libraries
+
+Java script based Libraries: NLP.js. Retext,Compromise,Natural
+
+Java based Libraries : Apache OpenNLP,StanfordNLP,CogCompNLP
+
+Platform: AWS AI Services,IBM Watson, Google Cloud Natural Language, Azure Cognitive Services, Oracle OCI data science/Digital Assistant
+
+
 ## Fast.ai 
 
 ### In article [fastai: A Layered API for Deep Learning](https://arxiv.org/pdf/2002.04688.pdf)
@@ -57,23 +73,6 @@ The fastai library provides most data augmentation in computer vision on the GPU
 
 ### [nbdev for exploratory programming](https://nbdev.fast.ai/tutorial/)
 bdev In order to assist in developing this library,we built a programming environment called nbdev,which allows users to create complete Python packages, including tests and a rich documentation system, all in Jupyter Notebooks [53]. nbdev is a system for exploratory programming
-
-
-
-
-
-## List of NLP libraries
-Here is a [list of NLP libraries](https://kleiber.me/blog/2018/02/25/top-10-python-nlp-libraries-2018/)
-
-Following are NLP libraires not listed in the above blog article: 
-
-AllenNLP, Intel NLP Architect,PyTorch-NLP, SciKit-Learn,SPark NLP, Textacy and numerous more non-English NLP libraries
-
-Java script based Libraries: NLP.js. Retext,Compromise,Natural
-
-Java based Libraries : Apache OpenNLP,StanfordNLP,CogCompNLP
-
-Platform: AWS AI Services,IBM Watson, Google Cloud Natural Language, Azure Cognitive Services, Oracle OCI data science/Digital Assistant
 
 
 
