@@ -1,8 +1,8 @@
 
 # NLP 
-[Sub field of Artificial Intelligence](https://en.wikipedia.org/wiki/Applications_of_artificial_intelligence)
-The business use case, The programming language (python, Java, Julia...), other AI capabilities 
-
+NLP is the [Artificial Intelligence applications](https://en.wikipedia.org/wiki/Applications_of_artificial_intelligence)
+that process and analyze large amounts of natural language data.
+ 
 ## The Problem to solve 
 Where the opportunities will be for NLP practionners 
 According to [Wipedia - NLP](https://en.wikipedia.org/wiki/Natural_language_processing#Speech), Challenges in natural language processing frequently involve speech recognition, natural language understanding, and natural language generation. 
