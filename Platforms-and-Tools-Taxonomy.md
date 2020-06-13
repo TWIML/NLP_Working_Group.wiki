@@ -1,5 +1,6 @@
 
 # NLP 
+[Sub field of Artificial Intelligence](https://en.wikipedia.org/wiki/Applications_of_artificial_intelligence)
 The business use case, The programming language (python, Java, Julia...), other AI capabilities 
 
 ## The Problem to solve 
