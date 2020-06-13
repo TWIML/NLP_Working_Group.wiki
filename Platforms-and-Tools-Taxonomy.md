@@ -108,4 +108,4 @@ According to [this blog](https://dzone.com/articles/life-beyond-kafka-with-apach
 According to [infoworld](https://www.infoworld.com/article/3379120/apache-kafka-vs-apache-pulsar-how-to-choose.html) 
 ....if you’re going to be building a messaging system that has to be multi-tenant or geo-replicated from the start, or that has large data storage needs, plus the need to easily query and process all that data no matter how long ago in the past, then I suggest kicking the tires of Apache Pulsar. It definitely fits some use cases that Apache Kafka can struggle with, while also working well in terms of the core features you need from a distributed log platform. 
 
-# CPU GPU TPU
+# CPU GPU TPU - Speed up what ? 
