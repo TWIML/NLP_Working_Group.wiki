@@ -32,7 +32,11 @@ Gartner’s recent Hype Cycle for BI and Analytics sums up the difference betwee
 
 
 
-## Fast.ai - open source for all use cases 
+
+
+
+
+## Fast.ai 
 
 ### In article [fastai: A Layered API for Deep Learning](https://arxiv.org/pdf/2002.04688.pdf)
 
