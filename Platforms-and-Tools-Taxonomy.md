@@ -30,6 +30,28 @@ This [Medium Article](https://medium.com/@lola.com/nlp-vs-nlu-whats-the-differen
 According to [Blog about NLG](https://narrativescience.com/resource/blog/what-is-natural-language-generation/)
 Gartner’s recent Hype Cycle for BI and Analytics sums up the difference between NLG and NLP (Natural Language Processing) well:  “Whereas NLP is focused on deriving analytic insights from textual data, NLG is used to synthesize textual content by combining analytic output with contextualized narratives.”
 
+## Fast.ai - open source for all use cases 
+In article [fastai: A Layered API for Deep Learning](https://arxiv.org/pdf/2002.04688.pdf)
+
+.....clarity and development speed of Keras [2] and the customizability of PyTorch
+
+The mid-level API provides the core deep learning and data-processing methods for each of these applications, and low-level APIs provide a library of optimized primitives and functional and object-oriented foundations, which allows the mid-level to be developed and customized. The library itself is built on top of PyTorch [5], NumPy [6], PIL [7], pandas [8], and various other libraries. 
+
+The tokenization is ﬂexible and can support many different organizers. The default used is Spacy. A SentencePiece tokenizer [15] is also provided by the library. Subword tokenization [16] [17], such as that provided by SentencePiece, has been used in many recent NLP breakthroughs [18] [19].
+
+fastai’s text models are based on AWD-LSTM [21]. The user community have provided external connectors to the popular HuggingFace Transformers library [22]
+
+The pandas library [8] already provides excellent support for processing tabular data sets, and fastai does not attempt to replace it. Instead, it adds additional functionality to pandas DataFrames through various pre-processing functions, such as automatically adding features that are useful for modelling with datedata.
+
+Because fastai provides a layered architecture, users of the software can customize every part, as they need. The layered architecture is also an important foundation in allowing PyTorch users to incrementally add fastai functionality to existing code bases. Furthermore, fastai’s layers are reused across all applications, so an investment in learning them can be leveraged across many different projects. 
+
+The fastai library provides most data augmentation in computer vision on the GPU at the batch level. Historically, the processing pipeline in computer vision has always been to open the images and apply data augmentation on the CPU, using a dedicated library such as PIL [7] or OpenCV [52], then batch the resultsbeforetransferringthemtotheGPUandusingthemtotrainthemodel
+
+
+[nbdev for exploratory programming](https://nbdev.fast.ai/tutorial/)
+bdev In order to assist in developing this library,we built a programming environment called nbdev,which allows users to create complete Python packages, including tests and a rich documentation system, all in Jupyter Notebooks [53]. nbdev is a system for exploratory programming
+
+
 
 ## List of NLP libraries
 Here is a [list of NLP libraries](https://kleiber.me/blog/2018/02/25/top-10-python-nlp-libraries-2018/)
