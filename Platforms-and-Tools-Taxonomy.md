@@ -38,7 +38,7 @@ Gartner’s recent Hype Cycle for BI and Analytics sums up the difference betwee
 
 
 
-## List of NLP libraries
+# List of NLP libraries
 Here is a [list of NLP libraries](https://kleiber.me/blog/2018/02/25/top-10-python-nlp-libraries-2018/)
 
 Following are NLP libraires not listed in the above blog article: 
@@ -52,7 +52,7 @@ Java based Libraries : Apache OpenNLP,StanfordNLP,CogCompNLP
 Platform: AWS AI Services,IBM Watson, Google Cloud Natural Language, Azure Cognitive Services, Oracle OCI data science/Digital Assistant
 
 
-## Fast.ai 
+# Fast.ai 
 
 ### In article [fastai: A Layered API for Deep Learning](https://arxiv.org/pdf/2002.04688.pdf)
 
@@ -107,3 +107,5 @@ According to [this blog](https://dzone.com/articles/life-beyond-kafka-with-apach
 
 According to [infoworld](https://www.infoworld.com/article/3379120/apache-kafka-vs-apache-pulsar-how-to-choose.html) 
 ....if you’re going to be building a messaging system that has to be multi-tenant or geo-replicated from the start, or that has large data storage needs, plus the need to easily query and process all that data no matter how long ago in the past, then I suggest kicking the tires of Apache Pulsar. It definitely fits some use cases that Apache Kafka can struggle with, while also working well in terms of the core features you need from a distributed log platform. And if you don’t mind being on the cutting edge in terms of documentation and Stack Overflow questions answered, so much the better!
+
+# CPU GPU TPU
