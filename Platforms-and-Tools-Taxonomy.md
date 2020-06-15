@@ -76,7 +76,7 @@ The fastai library provides most data augmentation in computer vision on the GPU
 bdev In order to assist in developing this library,we built a programming environment called nbdev,which allows users to create complete Python packages, including tests and a rich documentation system, all in Jupyter Notebooks [53]. nbdev is a system for exploratory programming
 
 
-###  Production ready fast.ai based applications 
+###  fast.ai in production  
 
 1.) Deploy fastai model into a Kubernetes cluster using  [ BentoML ](https://forums.fast.ai/t/looking-for-feedback-on-kubernetes-deployment-guide/71124)
 
