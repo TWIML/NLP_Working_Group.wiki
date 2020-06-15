@@ -78,8 +78,9 @@ bdev In order to assist in developing this library,we built a programming enviro
 
 ###  Production ready fast.ai based applications 
 
-1.) [fastai model into a Kubernetes cluster using BentoML ](https://forums.fast.ai/t/looking-for-feedback-on-kubernetes-deployment-guide/71124)
+1.) Deploy fastai model into a Kubernetes cluster using  [ BentoML ](https://forums.fast.ai/t/looking-for-feedback-on-kubernetes-deployment-guide/71124)
 
+2.) Fast.ai already has a list of production ready platforms such as [Render](https://course.fast.ai/deployment_render.html)
 
 
 
