@@ -74,6 +74,8 @@ While Keras’ abstractions and functionality are useful for general machine lea
 
 [ contextualized word embedding is set to be the average of all the embeddings of the subtokens in a word ](https://github.com/allenai/allennlp/issues/4363)
 
+## AllenNLP [github repo](https://github.com/allenai/allennlp)
+
 # Fast.ai 
 
 ### In article [fastai: A Layered API for Deep Learning](https://arxiv.org/pdf/2002.04688.pdf)
