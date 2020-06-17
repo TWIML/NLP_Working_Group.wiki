@@ -66,6 +66,9 @@ Many existing NLP pipelines,  such as Stan-ford CoreNLP (Manning et al.,2014) an
 
 While Keras’ abstractions and functionality are useful for general machine learning, they are somewhat lacking for NLP, where input data types can be very complex and dynamic graph frameworks are more often necessar
 
+## Problems adopting AllenNLP 
+[ contextualized word embedding is set to be the average of all the embeddings of the subtokens in a word ](https://github.com/allenai/allennlp/issues/4363)
+
 # Fast.ai 
 
 ### In article [fastai: A Layered API for Deep Learning](https://arxiv.org/pdf/2002.04688.pdf)
