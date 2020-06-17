@@ -53,8 +53,18 @@ Java based Libraries : Apache OpenNLP,StanfordNLP,CogCompNLP
 Platform: AWS AI Services,IBM Watson, Google Cloud Natural Language, Azure Cognitive Services, Oracle OCI data science/Digital Assistant
 
 ##  Closer look at AllenNLP
+[AI2 has released the official v1 of its free NLP library](https://medium.com/ai2-blog/allennlp-1-0-df0327445509)
+Here is the related [White Paper](https://arxiv.org/pdf/1803.07640.pdf) 
 
+.....many research codebases bury high-level parameters under implementation details,are challenging to run and debug, and are difficult enough to extend that they are more likely to be rewritten.  This paper describes AllenNLP, a library for applying deep learning methods to NLP research,which addresses these issues with easy-to-use command-line tools,  declarative configuration-driven  experiments,  and modular NLP abstractions.   
 
+AllenNLP is an ongoing open-source effort maintained by several full-time engineers and re-searchers at the Allen Institute for Artificial Intelligence, as well as interns from top PhD programs and contributors from the broader NLP community. 
+
+AllenNLP is built on PyTorch (Paszke et al.,2017), which provides many attractive features for NLP research.PyTorch supports dynamic networks, has a clean“Pythonic” syntax, and is easy to use.The AllenNLP library provides (1) a flexible data API that handles intelligent batching and padding, (2) high-level abstractions for common operations in working with text, and (3) a modular and extensible experiment framework that makes doing good science easy.
+
+Many existing NLP pipelines,  such as Stan-ford CoreNLP (Manning et al.,2014) and spaCy6,focus on predicting linguistic structures rather than modeling NLP architectures.   While AllenNLP supports making predictions using pretrained models, its core focus is on enabling novel research.
+
+While Keras’ abstractions and functionality are useful for general machine learning, they are somewhat lacking for NLP, where input data types can be very complex and dynamic graph frameworks are more often necessar
 
 # Fast.ai 
 
