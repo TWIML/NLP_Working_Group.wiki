@@ -39,7 +39,10 @@ Gartner’s recent Hype Cycle for BI and Analytics sums up the difference betwee
 
 
 
-# List of NLP libraries
+# NLP libraries
+
+## List of NLP libraries
+
 Here is a [list of NLP libraries](https://kleiber.me/blog/2018/02/25/top-10-python-nlp-libraries-2018/)
 
 Following are NLP libraires not listed in the above blog article: 
@@ -53,6 +56,7 @@ Java based Libraries : Apache OpenNLP,StanfordNLP,CogCompNLP
 Platform: AWS AI Services,IBM Watson, Google Cloud Natural Language, Azure Cognitive Services, Oracle OCI data science/Digital Assistant
 
 ##  Closer look at AllenNLP
+
 [AI2 has released the official v1 of its free NLP library](https://medium.com/ai2-blog/allennlp-1-0-df0327445509)
 Here is the related [White Paper](https://arxiv.org/pdf/1803.07640.pdf) 
 
@@ -67,6 +71,7 @@ Many existing NLP pipelines,  such as Stan-ford CoreNLP (Manning et al.,2014) an
 While Keras’ abstractions and functionality are useful for general machine learning, they are somewhat lacking for NLP, where input data types can be very complex and dynamic graph frameworks are more often necessar
 
 ## Problems adopting AllenNLP 
+
 [ contextualized word embedding is set to be the average of all the embeddings of the subtokens in a word ](https://github.com/allenai/allennlp/issues/4363)
 
 # Fast.ai 
