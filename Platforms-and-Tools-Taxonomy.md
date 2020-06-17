@@ -52,6 +52,9 @@ Java based Libraries : Apache OpenNLP,StanfordNLP,CogCompNLP
 
 Platform: AWS AI Services,IBM Watson, Google Cloud Natural Language, Azure Cognitive Services, Oracle OCI data science/Digital Assistant
 
+##  Closer look at AllenNLP
+
+
 
 # Fast.ai 
 
