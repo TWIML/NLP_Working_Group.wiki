@@ -41,6 +41,14 @@ Gartner’s recent Hype Cycle for BI and Analytics sums up the difference betwee
 
 # NLP libraries
 
+This section probably needs to be rearranged and classify based on whether the library is written on top of
+Tensorflow or Pytorch
+
+Pytorch: Huggingface, AllenNLP, Spacy
+Tensorflow
+Apache MXNet: GLUON
+
+
 ## List of NLP libraries
 
 Here is a [list of NLP libraries](https://kleiber.me/blog/2018/02/25/top-10-python-nlp-libraries-2018/)
