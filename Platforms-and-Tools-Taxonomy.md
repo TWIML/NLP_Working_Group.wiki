@@ -35,10 +35,6 @@ Gartner’s recent Hype Cycle for BI and Analytics sums up the difference betwee
 
 
 
-
-
-
-
 # NLP libraries
 
 This section probably needs to be rearranged and classify based on whether the library is written on top of
@@ -116,17 +112,6 @@ bdev In order to assist in developing this library,we built a programming enviro
 2.) Fast.ai already has a list of production ready platforms such as [Render](https://course.fast.ai/deployment_render.html)
 
 
-
-# Data Lake
-
-## How to put the NLP applications into production ? 
-snowflake,  [Upsolver](https://idk.dev/how-ironsource-built-a-multi-purpose-data-lake-with-upsolver-amazon-s3-and-amazon-athena/)
-NLP data (Video, Audio, Text) needs to be store some where.    
-
-In a recent [podcast about upsolver](https://www.dataengineeringpodcast.com/upsolver-data-lake-database-administrator-episode-135/)  what do you have planned for your roadmap.....portability. So today we're really AWS focused, but we don't want to be exclusively for AWS customers, we want like kind of anyone who has a data lake or wants a data lake to be able to do it if they're on prem, if they're in Asia, or wherever it is. So I think that's a big thing is is just making sure that that that really everyone can have access. 
-
-
-
 # FLOW.....
 
 ##  MLflow is a Databricks project and Kubeflow is widely backed by Google. 
@@ -142,21 +127,3 @@ MLflow is a python package that covers some key steps in model management. Kubef
 [AI Chips](https://cset.georgetown.edu/wp-content/uploads/AI-Chips%E2%80%94What-They-Are-and-Why-They-Matter.pdf)
 
 [SGD CPu vs GPU Sync vs. Async](https://faculty.ucmerced.edu/frusu/Papers/Conference/2019-ipdps-sgd-cpu-gpu.pdf)
-
-# Streaming
-
-##  Pulsar vs Kafka
-
-According to [this blog](https://dzone.com/articles/life-beyond-kafka-with-apache-pulsar)
-
-"..due to the design of Kafka, all of my projects using Kafka have been suffering similar problems:
-
-    High latency.
-    Poor scalability.
-    Difficulty supporting a global architecture.
-    High OpEx."
-
-According to [infoworld](https://www.infoworld.com/article/3379120/apache-kafka-vs-apache-pulsar-how-to-choose.html) 
-....if you’re going to be building a messaging system that has to be multi-tenant or geo-replicated from the start, or that has large data storage needs, plus the need to easily query and process all that data no matter how long ago in the past, then I suggest kicking the tires of Apache Pulsar. It definitely fits some use cases that Apache Kafka can struggle with, while also working well in terms of the core features you need from a distributed log platform. 
-
-# CPU GPU TPU - Speed up what ? 
