@@ -137,6 +137,8 @@ MLflow is a python package that covers some key steps in model management. Kubef
 
 [A Survey on Distributed Machine learning ](https://arxiv.org/ftp/arxiv/papers/1912/1912.09789.pdf)
 
+[Linear Algebra Libraries for High-Performance Computing](http://www.netlib.org/utk/people/JackDongarra/SLIDES/sc2011-tutorial.pdf)
+
 # Streaming
 
 ##  Pulsar vs Kafka
