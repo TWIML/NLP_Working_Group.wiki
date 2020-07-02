@@ -141,6 +141,8 @@ MLflow is a python package that covers some key steps in model management. Kubef
 
 [AI Chips](https://cset.georgetown.edu/wp-content/uploads/AI-Chips%E2%80%94What-They-Are-and-Why-They-Matter.pdf)
 
+[SGD CPu vs GPU Sync vs. Async](https://faculty.ucmerced.edu/frusu/Papers/Conference/2019-ipdps-sgd-cpu-gpu.pdf)
+
 # Streaming
 
 ##  Pulsar vs Kafka
