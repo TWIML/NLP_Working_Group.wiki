@@ -133,11 +133,13 @@ In a recent [podcast about upsolver](https://www.dataengineeringpodcast.com/upso
 
 MLflow is a python package that covers some key steps in model management. Kubeflow is a combination of open-source libraries that depends on a Kubernetes cluster to provide a computing environment for ML model development and production tools
 
-# Distributed Machine Learning
+# HPC and Distributed Machine Learning
 
 [A Survey on Distributed Machine learning ](https://arxiv.org/ftp/arxiv/papers/1912/1912.09789.pdf)
 
 [Linear Algebra Libraries for High-Performance Computing](http://www.netlib.org/utk/people/JackDongarra/SLIDES/sc2011-tutorial.pdf)
+
+[AI Chips](https://cset.georgetown.edu/wp-content/uploads/AI-Chips%E2%80%94What-They-Are-and-Why-They-Matter.pdf)
 
 # Streaming
 
