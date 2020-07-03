@@ -118,6 +118,8 @@ bdev In order to assist in developing this library,we built a programming enviro
 
 MLflow is a python package that covers some key steps in model management. Kubeflow is a combination of open-source libraries that depends on a Kubernetes cluster to provide a computing environment for ML model development and production tools
 
+[Mlops vs. Devops](https://techcommunity.microsoft.com/t5/educator-developer-blog/machine-learning-devops-mlops-with-azure-ml/ba-p/742150)
+
 # HPC and Distributed Machine Learning
 
 [A Survey on Distributed Machine learning ](https://arxiv.org/ftp/arxiv/papers/1912/1912.09789.pdf)
