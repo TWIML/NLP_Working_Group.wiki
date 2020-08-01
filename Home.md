@@ -1,7 +1,7 @@
 Welcome to the NLP Working Group!!!
 
 Idea of this group is to explore industry use cases on NLP & work on projects.
-See [Notebooks](https://docs.google.com/document/d/10MVL_g_HAXfQKPofWyZkmYk_pHy5OjQlh7W-JTDfHsQ/edit)created by members exporing variuose NLP methods including on the novel Modern Slavery dataset.
+See [Notebooks](https://docs.google.com/document/d/10MVL_g_HAXfQKPofWyZkmYk_pHy5OjQlh7W-JTDfHsQ/edit) created by members exporing variuose NLP methods including on the novel Modern Slavery dataset.
 
 Join Slack Channel [#nlp_projects](https://twimlai.slack.com/archives/C012Y999ULS) to get latest updates.
 This group meet every Saturday 9:30 am PST. If interested Join [Zoom](https://us02web.zoom.us/j/87248597742) call.
